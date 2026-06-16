@@ -1,0 +1,6 @@
+a=str(input("Enter your city: "))
+f=open("test.txt","a")
+f.write("\n   I  live in ")
+f.write(a)
+f.close()
+print("Data is added!")

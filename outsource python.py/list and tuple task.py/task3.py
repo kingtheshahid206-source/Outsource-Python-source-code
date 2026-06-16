@@ -1,0 +1,5 @@
+tuple=("Rahul",20,"Pune","Python")
+print("Name: ",tuple[0])
+print("Age: ",tuple[1])
+print("City: ",tuple[2])
+print("Course: ",tuple[3])
